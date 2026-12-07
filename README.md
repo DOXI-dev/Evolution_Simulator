@@ -1,8 +1,7 @@
 # Evolution Simulator
 > Watch creatures evolve in their environment.
 
-<img src="Evo_start.png" width="300" alt="Simulation at start"> 
-<img src="Evo_end.png" width="300" alt="Simulation later on">
+<img src="Evo_start.png" width="300" alt="Simulation at start"> <img src="Evo_end.png" width="300" alt="Simulation later on">
 
 ## Get started
 ### Download and run
